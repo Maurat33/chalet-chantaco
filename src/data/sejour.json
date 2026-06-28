@@ -1,0 +1,51 @@
+{
+  "checkin": {
+    "heure": "À partir de 15h",
+    "acces": "Trouvez les clés dans une boîte à clés située à côté de la porte d'entrée. Le code vous sera envoyé par SMS la veille de votre arrivée.",
+    "cle_info": "Utilisez la clé pour ouvrir la serrure. Utilisez le pass pour ouvrir le portail et la barrière.",
+    "parking": "Stationnement disponible devant la maison (1–2 voitures). Parking supplémentaire à l'entrée du village."
+  },
+  "wifi": {
+    "reseau": "Bbox-45PO85",
+    "mdp": "oliviaairbnb"
+  },
+  "equipements": [
+    { "categorie": "Couchage", "items": ["2× Lit simple 90×200 cm (draps non fournis)", "2× Lit double 140×200 cm (draps non fournis)", "Clic-clac 2 places (draps non fournis)", "Lit bébé 60×120 cm (sur demande)"] },
+    { "categorie": "Cuisine", "items": ["Four & plaques", "Réfrigérateur + congélateur", "Micro-onde", "Lave-vaisselle", "Cafetière Dolce Gusto", "Couverts complets", "Table à dîner 6 personnes"] },
+    { "categorie": "Électroménager", "items": ["Machine à laver", "Télévision", "WiFi"] }
+  ],
+  "regles": [
+    "Pas de tabac à l'intérieur, ni d'animaux sans autorisation préalable.",
+    "Respectez la propreté — gardez les espaces communs propres et rangez après vous.",
+    "Minimisez le bruit et respectez la tranquillité des voisins.",
+    "Pas d'invités supplémentaires sans autorisation (+15€/invité/nuit).",
+    "N'utilisez pas d'appareils électriques dangereux ou non autorisés.",
+    "Signalez immédiatement tout problème ou dommage survenu pendant votre séjour."
+  ],
+  "checkout": {
+    "heure": "Avant 11h",
+    "checklist": [
+      "Rassemblez toutes vos affaires",
+      "Éteignez lumières et appareils électriques",
+      "Videz les poubelles (containers à l'entrée du village)",
+      "Fermez toutes les portes et fenêtres",
+      "Déposez les clés dans la boîte sécurisée",
+      "Disposez le linge utilisé sur le sol"
+    ]
+  },
+  "transports": {
+    "velo": "Location disponible dans le village Khelus",
+    "bus": "Lignes 2 et 6 — arrêt Parcs de loisirs (10 min à pied)",
+    "gare": "Gare de La Hume — 15 min à pied (longer le village Khelus par le parc de la Chaineraie)",
+    "aeroport": "Aéroport Bordeaux-Mérignac — 40 min en voiture (A63 direction Bordeaux)"
+  },
+  "urgences": {
+    "samu": "15",
+    "police": "17",
+    "pompiers": "18",
+    "gendarmerie": "05 57 52 74 30",
+    "hopital": "05 57 52 90 00",
+    "pharmacie": "05 56 66 15 23",
+    "taxi": "AGM Taxi — 06 65 78 60 14"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "restaurants": [
+    { "id": "escalumade", "name": "Escalumade", "address": "8 Bd Pierre Dignac, Gujan-Mestras", "distance": "7 km", "phone": null, "website": "escalumade.com", "delivery": false },
+    { "id": "bistro50", "name": "Bistro'50", "address": "50 Av. de la Plage, Gujan-Mestras", "distance": "4 km", "phone": null, "website": "bistro50.fr", "delivery": false },
+    { "id": "pizzasmama", "name": "Les Pizzas de Mama", "address": "Gujan-Mestras", "distance": null, "phone": "05 56 66 63 28", "website": null, "delivery": true },
+    { "id": "kaiji", "name": "Kaiji Sushi", "address": "Gujan-Mestras", "distance": null, "phone": "05 56 83 91 47", "website": null, "delivery": true }
+  ],
+  "drink_chill": [
+    { "id": "coorniche", "name": "Co(o)rniche", "address": "46 Av. Louis Gaume, La Teste-de-Buch", "distance": "13 km", "phone": "05 56 22 72 11", "website": "lacoorniche.com", "delivery": false },
+    { "id": "bidart", "name": "Chez Bidart — Huîtres", "address": "Port de Meyran centre, Gujan-Mestras", "distance": "5 km", "phone": "06 49 79 64 22", "website": null, "delivery": false },
+    { "id": "limon", "name": "Limon", "address": "62 Av. de la Plage, La Hume", "distance": "4 km", "phone": "06 23 26 21 73", "website": "limonrestaurant.fr", "delivery": false },
+    { "id": "patisserie", "name": "La Patisserie de Ma Fille", "address": "Pl. des Marquises, Arcachon", "distance": "10 km", "phone": "05 54 31 01 02", "website": null, "delivery": false }
+  ],
+  "shopping": [
+    { "id": "papilles", "name": "Les Papilles qui Frétillent", "address": "42 Cr de la République, Gujan-Mestras", "distance": "7 km", "hours": "Mar–Sam 9h30–12h30 et 14h30–20h", "phone": null },
+    { "id": "leclerc", "name": "Centre Commercial Leclerc", "address": "1060 Av. de l'Europe, La Teste-de-Buch", "distance": "3 km", "hours": "Lun–Sam 9h–20h", "phone": null },
+    { "id": "hyperu", "name": "Hyper U", "address": "Av. de Césarée, Gujan-Mestras", "distance": "5 km", "hours": "Tous les jours", "phone": null },
+    { "id": "marche", "name": "Marché local", "address": "Rue des Halles, La Teste-de-Buch", "distance": "7 km", "hours": "Jeu, Sam, Dim 7h–13h", "phone": null }
+  ],
+  "activites": [
+    { "id": "pilat", "name": "Dune du Pilat", "description": "Plus haute dune d'Europe (103,6 m), vue imprenable sur l'Atlantique et le Bassin d'Arcachon.", "distance": "20 min en voiture", "address": "Route de Biscarrosse, 33115 Pyla-sur-mer", "emoji": "🏜️" },
+    { "id": "tchanquees", "name": "Cabanes Tchanquées", "description": "Deux cabanes sur pilotis sur l'Île aux Oiseaux, emblèmes du Bassin. Navette payante depuis Arcachon.", "distance": "25 min", "address": "Île aux Oiseaux, Arcachon", "emoji": "🛖" },
+    { "id": "velo", "name": "Location de vélo", "description": "Rejoignez les plages océanes, la Dune du Pilat et le centre commercial à vélo.", "distance": "Sur place", "address": "Village de vacances Khelus", "emoji": "🚴" },
+    { "id": "navigation", "name": "Navigation & Bateau", "description": "Excursions en bateau autour du Bassin d'Arcachon.", "distance": "7 km", "address": "68 Av. du Général Leclerc, La Teste-de-Buch", "emoji": "⛵" }
+  ]
+}

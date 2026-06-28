@@ -1,0 +1,24 @@
+[
+  {
+    "id": "huitres",
+    "name": "Plateau d'huîtres",
+    "description": "Huîtres fraîches du Bassin d'Arcachon, livrées directement au chalet. Accompagnées de pain et beurre.",
+    "price": "À partir de 25€",
+    "delivery": "Livraison matin",
+    "persons": "2–6 pers.",
+    "badge": "LE PRÉFÉRÉ",
+    "emoji": "🦪",
+    "image": null
+  },
+  {
+    "id": "charcuterie",
+    "name": "Plateau charcuterie & fromages",
+    "description": "Sélection de charcuteries et fromages locaux, avec cornichons, pain artisanal et confiture.",
+    "price": "35€",
+    "delivery": "Livraison matin",
+    "persons": "2–4 pers.",
+    "badge": null,
+    "emoji": "🧀",
+    "image": null
+  }
+]
