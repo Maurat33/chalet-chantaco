@@ -1,0 +1,89 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: public/images
+public_folder: /images
+
+collections:
+  - name: general
+    label: Général
+    files:
+      - label: Infos générales
+        name: general
+        file: src/data/general.json
+        format: json
+        fields:
+          - { label: Nom du chalet, name: chalet_name, widget: string }
+          - { label: Adresse, name: address, widget: string }
+          - { label: Numéro WhatsApp (sans +), name: whatsapp_number, widget: string }
+          - { label: Image hero, name: hero_image, widget: image }
+
+  - name: histoire
+    label: Notre histoire
+    files:
+      - label: Histoire
+        name: histoire
+        file: src/data/histoire.json
+        format: json
+        fields:
+          - { label: Prénom hôte, name: prenom, widget: string }
+          - { label: Texte de présentation, name: texte, widget: text }
+          - { label: Photo hôte, name: photo, widget: image }
+          - { label: Téléphone, name: telephone, widget: string }
+          - { label: Email, name: email, widget: string }
+          - { label: Instagram, name: instagram, widget: string }
+
+  - name: services
+    label: Services à la carte
+    label_singular: Service
+    folder: src/data
+    create: true
+    identifier_field: id
+    format: json
+    fields:
+      - { label: ID (slug), name: id, widget: string }
+      - { label: Nom, name: name, widget: string }
+      - { label: Description, name: description, widget: text }
+      - { label: Prix, name: price, widget: string }
+      - { label: Livraison, name: delivery, widget: string, required: false }
+      - { label: Personnes, name: persons, widget: string, required: false }
+      - { label: Badge (ex. LE PRÉFÉRÉ), name: badge, widget: string, required: false }
+      - { label: Emoji, name: emoji, widget: string, required: false }
+      - { label: Image, name: image, widget: image, required: false }
+
+  - name: sejour
+    label: Votre séjour
+    files:
+      - label: Séjour
+        name: sejour
+        file: src/data/sejour.json
+        format: json
+        fields:
+          - label: WiFi
+            name: wifi
+            widget: object
+            fields:
+              - { label: Réseau, name: reseau, widget: string }
+              - { label: Mot de passe, name: mdp, widget: string }
+          - label: Check-in
+            name: checkin
+            widget: object
+            fields:
+              - { label: Heure d'arrivée, name: heure, widget: string }
+              - { label: Accès (boîte à clés), name: acces, widget: text }
+              - { label: Info clé, name: cle_info, widget: text }
+              - { label: Parking, name: parking, widget: text }
+          - label: Check-out
+            name: checkout
+            widget: object
+            fields:
+              - { label: Heure de départ, name: heure, widget: string }
+              - label: Checklist départ
+                name: checklist
+                widget: list
+                field: { label: Étape, name: item, widget: string }
+          - label: Règles
+            name: regles
+            widget: list
+            field: { label: Règle, name: item, widget: string }
