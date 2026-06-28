@@ -1,0 +1,94 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-forest: #2d4a2a;
+  --color-terracotta: #c1612a;
+  --color-sand: #f5efe8;
+  --color-card: #ffffff;
+  --color-text: #2d2d2d;
+  --color-text-muted: #888888;
+  --color-border: #e0d5c8;
+  --color-whatsapp: #25D366;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-sans: system-ui, -apple-system, sans-serif;
+  --max-width: 430px;
+  --radius-card: 16px;
+  --radius-button: 20px;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+html, body {
+  height: 100%;
+  background: var(--color-sand);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--color-sand);
+  position: relative;
+  overflow-x: hidden;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-sans);
+  border: none;
+  outline: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Shared page hero styles (used by all sub-pages) */
+.page-hero {
+  position: relative;
+  height: 140px;
+  background-size: cover;
+  background-position: center;
+}
+
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+}
+
+.page-hero-top {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1;
+}
+
+.page-hero-bottom {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 1;
+}
+
+.page-title {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: white;
+  font-weight: bold;
+}
