@@ -1,0 +1,37 @@
+.adresses-hero {
+  background-color: var(--color-forest);
+}
+
+.adresses-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.adresses-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.adresses-tab {
+  flex-shrink: 0;
+  padding: 8px 14px;
+  border-radius: var(--radius-button);
+  font-size: 12px;
+  font-weight: 600;
+  background: white;
+  color: var(--color-text-muted);
+  box-shadow: var(--shadow-card);
+  white-space: nowrap;
+}
+
+.adresses-tab.active {
+  background: var(--color-terracotta);
+  color: white;
+}
+
+.adresses-list {
+  padding: 8px 16px 24px;
+}

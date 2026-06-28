@@ -1,0 +1,58 @@
+.address-card {
+  background: var(--color-card);
+  border-radius: var(--radius-card);
+  padding: 14px;
+  box-shadow: var(--shadow-card);
+  margin-bottom: 10px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.address-card-emoji {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.address-card-content {
+  flex: 1;
+}
+
+.address-card-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.address-card-address,
+.address-card-distance,
+.address-card-hours,
+.address-card-desc {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-bottom: 3px;
+  line-height: 1.4;
+}
+
+.address-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.address-card-link {
+  font-size: 11px;
+  color: var(--color-terracotta);
+  font-weight: 600;
+}
+
+.address-card-tag {
+  font-size: 11px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-weight: 600;
+}
