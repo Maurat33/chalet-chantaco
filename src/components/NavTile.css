@@ -1,0 +1,29 @@
+.nav-tile {
+  background: var(--color-card);
+  border-radius: var(--radius-card);
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  width: 100%;
+}
+
+.nav-tile:active {
+  transform: scale(0.97);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+}
+
+.nav-tile-icon {
+  font-size: 32px;
+}
+
+.nav-tile-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+  text-align: center;
+  line-height: 1.3;
+}
